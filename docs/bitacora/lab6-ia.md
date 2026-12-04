@@ -18,19 +18,25 @@ CÓMO SE RELLENA (léelo y borra este comentario si quieres; el script de evalua
   dices para qué lo usaste y adjuntas aquí el código y el prompt LITERAL.
 -->
 
-No he usado IA.
-
 ## Entrada 1
-- **Herramienta:** 
+- **Herramienta:**
+ChatGPT 
 - **Prompt (literal, copiado tal cual):**
-```text
+```No consigo solucionar el Incidente 1. Puedes darme más pistas (aparte de las del pdf) o exponerme, a secas, lo que he de hacer, concretamente?
 
 ```
 - **Código recibido (el fragmento, o la ruta del archivo donde está):**
-```sql
+```No aplica
 
 ```
-- **Dónde lo usé (parte, script o pregunta):** 
-- **Propósito (para qué lo necesitaba):** 
+- **Dónde lo usé (parte, script o pregunta):**
+INC-601 (la información de la consulta; no hubo código)
+- **Propósito (para qué lo necesitaba):**
+Hice la consulta para que me otorgase más explicaciones y pistas para resolver el incidente, aunque en realidad me dijo realmente lo que tenía que hacer 
 - **Qué hace (con mis palabras; línea a línea si es SQL corto):** 
+No hubo código
 - **Evidencia de ejecución (archivo de docs/bitacora/lab6/evidencia con mi cabecera):** 
+No aplica
+
+
+Existen otras entradas, pero de relevancia anecdótica, como comentar que estoy haciendo una práctica, adjuntar el pdf, o dudas específicas no enteramente relacionadas con el laboratorio.
